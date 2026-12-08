@@ -1,6 +1,12 @@
 # WanderList
 
-**Project type: Coursework.**
+**Project class: Coursework.**
+
+**Assignment type: Course-assigned individual final project.**
+
+**Build ownership: Individually built.**
+
+The owner confirmed that this was a final project assigned for the course, rather than a project developed progressively through the semester.
 
 A React Native/Expo travel bucket-list application with destination photos/notes, visited-state tracking, map links, authentication, and sharing/export components.
 
