@@ -1,5 +1,7 @@
 # WanderList
 
+**Project type: Coursework.**
+
 A React Native/Expo travel bucket-list application with destination photos/notes, visited-state tracking, map links, authentication, and sharing/export components.
 
 INFO-3141 — Intermediate Mobile Development, semester 5 (spreadsheet mapping).
@@ -31,7 +33,7 @@ No test script or automated feature suite was found. Manually check sign-in, des
 
 ## Project materials and status
 
-See [the materials reconciliation](docs/materials.md) for requirement/source mappings, provenance, and known discrepancies. This is a coursework/personal-project archive under review; no passing build, complete rubric compliance, live deployment, or performance result is asserted by this documentation update.
+See [the materials reconciliation](docs/materials.md) for requirement/source mappings, provenance, and known discrepancies. This coursework archive is under review; no passing build, complete rubric compliance, live deployment, or performance result is asserted by this documentation update.
 
 ## Contributing and attribution
 
