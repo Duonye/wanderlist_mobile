@@ -2,9 +2,17 @@
 
 ## Provenance
 
+**Project class: Coursework.**
+
+**Assignment type: Course-assigned individual final project.**
+
+**Build ownership: Individually built.**
+
+The owner confirmed that this was a final project assigned for the course, rather than a project developed progressively through the semester.
+
 INFO-3141 — Intermediate Mobile Development, semester 5 (spreadsheet mapping).
 
-Reviewed source materials are kept in the project owner's `5th/Mob Dev Inter/Final Project/Materials` folder. Source document names are recorded here so their provenance remains clear without requiring public access to a private Drive folder.
+Reviewed source materials are kept in the project owner's `5th/Mob Dev Inter/WanderList/Materials` folder. Source document names are recorded here so their provenance remains clear without requiring public access to a private Drive folder.
 
 - Project Documentation.docx
 
@@ -23,12 +31,12 @@ For split projects, `client:` and `server:` refer to the corresponding companion
 ## Reconciled differences and remaining work
 
 - Project Documentation.docx names WanderList and lists Expo APIs. That agrees with the JavaScript repository, not the spreadsheet's Kotlin/Java labels.
-- Project Structure.txt in the same Materials folder describes DocuScanAI; exclude it from WanderList's architecture.
+- The misplaced structure document describing DocuScanAI was moved to its sixth-semester Materials folder; it does not describe WanderList.
 - The proposal lists Firestore, but the current repository also has local storage. Do not claim implemented cloud synchronization without checking its behavior.
 
 ## Evidence quality and repository hygiene
 
-Materials named Plan.txt, Project Logs.txt, or System Design.txt may be templates or incomplete notes. Do not present placeholder content, a proposed architecture, or reconstructed events as an actual delivery history. Record new validation results with their actual date, environment, command, and outcome.
+The obsolete Plan.txt, Project Logs.txt, and System Design.txt placeholders are not maintained. Keep requirements, decisions, and dated verification evidence in the project's current documentation and review records. Do not present reconstructed events or proposed architecture as delivery history.
 
 This reconciliation summarizes course context rather than republishing complete assignment handouts. Keep provided tests, starter code, libraries, and their notices attributable to their original sources. Do not add a blanket license to material whose ownership has not been established.
 
