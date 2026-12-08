@@ -2,11 +2,17 @@
 
 ## Provenance
 
-Project classification: Coursework. The owner confirmed this classification.
+**Project class: Coursework.**
+
+**Assignment type: Course-assigned individual final project.**
+
+**Build ownership: Individually built.**
+
+The owner confirmed that this was a final project assigned for the course, rather than a project developed progressively through the semester.
 
 INFO-3141 — Intermediate Mobile Development, semester 5 (spreadsheet mapping).
 
-Reviewed source materials are kept in the project owner's `5th/Mob Dev Inter/Final Project/Materials` folder. Source document names are recorded here so their provenance remains clear without requiring public access to a private Drive folder.
+Reviewed source materials are kept in the project owner's `5th/Mob Dev Inter/WanderList/Materials` folder. Source document names are recorded here so their provenance remains clear without requiring public access to a private Drive folder.
 
 - Project Documentation.docx
 
@@ -25,7 +31,7 @@ For split projects, `client:` and `server:` refer to the corresponding companion
 ## Reconciled differences and remaining work
 
 - Project Documentation.docx names WanderList and lists Expo APIs. That agrees with the JavaScript repository, not the spreadsheet's Kotlin/Java labels.
-- Project Structure.txt in the same Materials folder describes DocuScanAI; exclude it from WanderList's architecture.
+- The misplaced structure document describing DocuScanAI was moved to its sixth-semester Materials folder; it does not describe WanderList.
 - The proposal lists Firestore, but the current repository also has local storage. Do not claim implemented cloud synchronization without checking its behavior.
 
 ## Evidence quality and repository hygiene
